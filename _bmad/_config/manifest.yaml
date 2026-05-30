@@ -1,0 +1,21 @@
+installation:
+  version: 6.8.0
+  installDate: 2026-05-30T14:28:26.207Z
+  lastUpdated: 2026-05-30T14:28:26.207Z
+modules:
+  - name: core
+    version: 6.8.0
+    installDate: 2026-05-30T14:28:26.188Z
+    lastUpdated: 2026-05-30T14:28:26.207Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.8.0
+    installDate: 2026-05-30T14:28:26.177Z
+    lastUpdated: 2026-05-30T14:28:26.207Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+ides:
+  - antigravity
