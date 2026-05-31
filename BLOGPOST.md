@@ -1,6 +1,5 @@
 # Redefining Support: Building an Ambient Gen AI Copilot for Call Centers in APAC
 
-### 🚀 Google Gen AI Academy: "Meet the Builders" Campaign Submission
 **Author:** Amit Muralkar  
 **Project:** Vanguard Empathy Shield  
 **Google AI Stack:** Google Gemini 1.5 Flash API & Google Cloud Run  
@@ -68,41 +67,6 @@ Asynchronously, immediately upon call termination:
 2. **Google Cloud Run:**
    - Packages the Next.js App Router full-stack runtime, lightweight caching fallbacks, and WebSockets receivers inside a production-grade multi-stage container. Cloud Run scales the real-time telemetry serverlessly while maintaining low connection latency.
 
----
-
-## How to Set Up and Test the Showcase App
-
-### Prerequisites
-- Node.js 18+ installed locally.
-- A Google Gemini API Key (available for free at the [Google AI Studio](https://aistudio.google.com/)).
-
-### Step 1: Install Dependencies
-```bash
-git clone https://github.com/amitmuralkar-ui/NextGenCC.git
-cd NextGenCC
-npm install
-```
-
-### Step 2: Configure Environment Secret
-Create a `.env.local` file in the project root:
-```bash
-GEMINI_API_KEY="your-gemini-api-key-here"
-```
-
-### Step 3: Run the Development Server
-```bash
-npm run dev
-```
-*Open `http://localhost:3000` in your web browser. You will be greeted by the APAC Builder Pitch page. Click **"Launch Live Simulation Console"** to run pre-recorded customer crisis stories and see live Gemini AI grading in action.*
-
-### Step 4: Run the Production Docker Container
-To verify the containerized bundle:
-```bash
-docker-compose up --build
-```
-*Port `8080` is exposed, matching standard Google Cloud Run port bindings.*
-
----
 
 ## Conclusion: Empowering, Not Policing
 
